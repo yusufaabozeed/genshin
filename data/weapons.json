@@ -728,6 +728,33 @@
       ]
     }
   },
+  "blazing_lionfang": {
+    "id": "blazing_lionfang",
+    "name": "Blazing Lionfang",
+    "rarity": 4,
+    "type": "Claymore",
+    "substat": "Energy Recharge",
+    "substatVal90": "10%",
+    "effectName": "Song of Our Covenant",
+    "tiers": {
+      "domain": [
+        "blazing_sacrificial_heart_s_terror",
+        "blazing_sacrificial_heart_s_hesitance",
+        "blazing_sacrificial_heart_s_resolve",
+        "blazing_sacrificial_heart_s_splendor"
+      ],
+      "elite": [
+        "snowborn_heartshard",
+        "snowborn_mirrorheart",
+        "snowborn_heart_of_ignorance"
+      ],
+      "common": [
+        "chimeric_core",
+        "symbiotic_chimeric_nucleus",
+        "prime_chimeric_nexus"
+      ]
+    }
+  },
   "bloodsoaked_ruins": {
     "id": "bloodsoaked_ruins",
     "name": "Bloodsoaked Ruins",
@@ -4725,6 +4752,33 @@
       ]
     }
   },
+  "silverdawn": {
+    "id": "silverdawn",
+    "name": "Silverdawn",
+    "rarity": 5,
+    "type": "Bow",
+    "substat": "CRIT DMG",
+    "substatVal90": "9.6%",
+    "effectName": "White Star Overture",
+    "tiers": {
+      "domain": [
+        "the_frost_emperor_s_revival",
+        "the_frost_emperor_s_ceremony",
+        "the_frost_emperor_s_lament",
+        "the_frost_emperor_s_farewell"
+      ],
+      "elite": [
+        "snowborn_heartshard",
+        "snowborn_mirrorheart",
+        "snowborn_heart_of_ignorance"
+      ],
+      "common": [
+        "ethereal_glimmershard",
+        "ethereal_crystal",
+        "ethereal_crystalscale_stone"
+      ]
+    }
+  },
   "silver_light": {
     "id": "silver_light",
     "name": "Silver Light",
@@ -5964,6 +6018,33 @@
         "meshing_gear",
         "mechanical_spur_gear",
         "artificed_dynamic_gear"
+      ]
+    }
+  },
+  "torrents_of_spring": {
+    "id": "torrents_of_spring",
+    "name": "Torrents of Spring",
+    "rarity": 5,
+    "type": "Claymore",
+    "substat": "ATK",
+    "substatVal90": "3.6%",
+    "effectName": "Wavebreaking Thunder",
+    "tiers": {
+      "domain": [
+        "rise_of_the_pale_star_army",
+        "muster_of_the_pale_star_army",
+        "clarion_of_the_pale_star_army",
+        "triumph_of_the_pale_star_army"
+      ],
+      "elite": [
+        "accreted_fragment",
+        "accreted_mass",
+        "accreted_growth"
+      ],
+      "common": [
+        "chimeric_core",
+        "symbiotic_chimeric_nucleus",
+        "prime_chimeric_nexus"
       ]
     }
   },

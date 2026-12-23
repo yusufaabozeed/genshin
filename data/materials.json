@@ -1274,6 +1274,14 @@
     "days": [],
     "domain": ""
   },
+  "condensed_crystallum": {
+    "id": "condensed_crystallum",
+    "name": "Condensed Crystallum",
+    "rarity": 4,
+    "category": "AVATAR_MATERIAL",
+    "days": [],
+    "domain": ""
+  },
   "condensed_resin": {
     "id": "condensed_resin",
     "name": "Condensed Resin",
@@ -1558,6 +1566,14 @@
     "id": "daka_s_bell",
     "name": "Daka's Bell",
     "rarity": 5,
+    "category": "AVATAR_MATERIAL",
+    "days": [],
+    "domain": ""
+  },
+  "damaged_flint": {
+    "id": "damaged_flint",
+    "name": "Damaged Flint",
+    "rarity": 4,
     "category": "AVATAR_MATERIAL",
     "days": [],
     "domain": ""
@@ -1974,6 +1990,30 @@
     "days": [],
     "domain": ""
   },
+  "effulgent_illusion_s_armor": {
+    "id": "effulgent_illusion_s_armor",
+    "name": "Effulgent Illusion's Armor",
+    "rarity": 5,
+    "category": "AVATAR_MATERIAL",
+    "days": [],
+    "domain": ""
+  },
+  "effulgent_illusion_s_crown": {
+    "id": "effulgent_illusion_s_crown",
+    "name": "Effulgent Illusion's Crown",
+    "rarity": 5,
+    "category": "AVATAR_MATERIAL",
+    "days": [],
+    "domain": ""
+  },
+  "effulgent_illusion_s_essence": {
+    "id": "effulgent_illusion_s_essence",
+    "name": "Effulgent Illusion's Essence",
+    "rarity": 5,
+    "category": "AVATAR_MATERIAL",
+    "days": [],
+    "domain": ""
+  },
   "electro_crystal": {
     "id": "electro_crystal",
     "name": "Electro Crystal",
@@ -2239,6 +2279,14 @@
     "name": "Fading Candle",
     "rarity": 5,
     "category": "AVATAR_MATERIAL",
+    "days": [],
+    "domain": ""
+  },
+  "fairy_wormwood": {
+    "id": "fairy_wormwood",
+    "name": "Fairy Wormwood",
+    "rarity": 1,
+    "category": "EXCHANGE",
     "days": [],
     "domain": ""
   },
@@ -3610,6 +3658,14 @@
     "days": [],
     "domain": ""
   },
+  "kristallfold": {
+    "id": "kristallfold",
+    "name": "Kristallfold",
+    "rarity": 1,
+    "category": "EXCHANGE",
+    "days": [],
+    "domain": ""
+  },
   "krumkake_bolt": {
     "id": "krumkake_bolt",
     "name": "Krumkake Bolt",
@@ -3637,6 +3693,14 @@
   "lakkaberry": {
     "id": "lakkaberry",
     "name": "Lakkaberry",
+    "rarity": 1,
+    "category": "EXCHANGE",
+    "days": [],
+    "domain": ""
+  },
+  "lanternberry": {
+    "id": "lanternberry",
+    "name": "Lanternberry",
     "rarity": 1,
     "category": "EXCHANGE",
     "days": [],
@@ -5754,9 +5818,25 @@
     "days": [],
     "domain": ""
   },
+  "remnant_incense_guide_novokitezhgrad": {
+    "id": "remnant_incense_guide_novokitezhgrad",
+    "name": "Remnant Incense Guide - Novokitezhgrad",
+    "rarity": 4,
+    "category": "CONSUME",
+    "days": [],
+    "domain": ""
+  },
   "remnant_incense_guide_snowgrave": {
     "id": "remnant_incense_guide_snowgrave",
     "name": "Remnant Incense Guide - Snowgrave",
+    "rarity": 4,
+    "category": "CONSUME",
+    "days": [],
+    "domain": ""
+  },
+  "remnant_incense_guide_teplo_oasis": {
+    "id": "remnant_incense_guide_teplo_oasis",
+    "name": "Remnant Incense Guide - Teplo Oasis",
     "rarity": 4,
     "category": "CONSUME",
     "days": [],
@@ -6226,6 +6306,14 @@
     "days": [],
     "domain": ""
   },
+  "shattered_stability_anchor": {
+    "id": "shattered_stability_anchor",
+    "name": "Shattered Stability Anchor",
+    "rarity": 4,
+    "category": "AVATAR_MATERIAL",
+    "days": [],
+    "domain": ""
+  },
   "sheath_of_the_secret_source": {
     "id": "sheath_of_the_secret_source",
     "name": "Sheath of the Secret Source",
@@ -6514,6 +6602,30 @@
     "days": [],
     "domain": ""
   },
+  "snowborn_heart_of_ignorance": {
+    "id": "snowborn_heart_of_ignorance",
+    "name": "Snowborn Heart of Ignorance",
+    "rarity": 4,
+    "category": "AVATAR_MATERIAL",
+    "days": [],
+    "domain": ""
+  },
+  "snowborn_heartshard": {
+    "id": "snowborn_heartshard",
+    "name": "Snowborn Heartshard",
+    "rarity": 2,
+    "category": "AVATAR_MATERIAL",
+    "days": [],
+    "domain": ""
+  },
+  "snowborn_mirrorheart": {
+    "id": "snowborn_mirrorheart",
+    "name": "Snowborn Mirrorheart",
+    "rarity": 3,
+    "category": "AVATAR_MATERIAL",
+    "days": [],
+    "domain": ""
+  },
   "snow_poplar_wood": {
     "id": "snow_poplar_wood",
     "name": "Snow Poplar Wood",
@@ -6675,6 +6787,14 @@
     "name": "Starconch",
     "rarity": 1,
     "category": "EXCHANGE",
+    "days": [],
+    "domain": ""
+  },
+  "stardust_trail_fiery_gleam_sigil": {
+    "id": "stardust_trail_fiery_gleam_sigil",
+    "name": "Stardust Trail: Fiery Gleam Sigil",
+    "rarity": 4,
+    "category": "CONSUME",
     "days": [],
     "domain": ""
   },
@@ -7843,6 +7963,14 @@
     "name": "Winter Icelea",
     "rarity": 1,
     "category": "EXCHANGE",
+    "days": [],
+    "domain": ""
+  },
+  "winterlight_frostpane": {
+    "id": "winterlight_frostpane",
+    "name": "Winterlight Frostpane",
+    "rarity": 4,
+    "category": "CONSUME",
     "days": [],
     "domain": ""
   },

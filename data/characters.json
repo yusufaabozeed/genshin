@@ -642,6 +642,99 @@
       "breakpoints": "CRIT Ratio 1:2 | ER: 130%-180% حسب الفريق"
     }
   },
+  "anastasya": {
+    "id": "anastasya",
+    "name": "Anastasya",
+    "arName": "Anastasya",
+    "rarity": 5,
+    "element": "Cryo",
+    "weaponType": "Bow",
+    "substat": "CRIT DMG",
+    "tiers": {
+      "gems": [
+        "shivada_jade_sliver",
+        "shivada_jade_fragment",
+        "shivada_jade_chunk",
+        "shivada_jade_gemstone"
+      ],
+      "boss": "shattered_stability_anchor",
+      "specialty": "fairy_wormwood",
+      "common": [
+        "chimeric_core",
+        "symbiotic_chimeric_nucleus",
+        "prime_chimeric_nexus"
+      ],
+      "books": [
+        "teachings_of_charity",
+        "guide_to_charity",
+        "philosophies_of_charity"
+      ],
+      "weeklyBoss": "effulgent_illusion_s_crown"
+    },
+    "talentPriority": [
+      "skill",
+      "burst",
+      "normal"
+    ],
+    "recommendedWeapons": [
+      {
+        "weaponId": "aqua_simulacra",
+        "tag": "أقوى خيار (5★)"
+      },
+      {
+        "weaponId": "astral_vulture_s_crimson_plumage",
+        "tag": "5★ مناسب (CRIT DMG)"
+      },
+      {
+        "weaponId": "golden_frostbound_oath",
+        "tag": "5★ مناسب (CRIT DMG)"
+      },
+      {
+        "weaponId": "hunter_s_path",
+        "tag": "5★ مناسب (CRIT Rate)"
+      }
+    ],
+    "recommendedArtifacts": [
+      {
+        "sets": [
+          {
+            "setId": "blizzard_strayer",
+            "pieces": 4
+          }
+        ],
+        "note": "طقم أساسي مناسب لعنصر Cryo"
+      },
+      {
+        "sets": [
+          {
+            "setId": "marechaussee_hunter",
+            "pieces": 4
+          }
+        ],
+        "note": "بديل قوي حسب دور الشخصية في الفريق"
+      }
+    ],
+    "artifactStats": {
+      "sands": [
+        "ATK%",
+        "Energy Recharge"
+      ],
+      "goblet": [
+        "Cryo DMG Bonus",
+        "Elemental Mastery"
+      ],
+      "circlet": [
+        "CRIT Rate",
+        "CRIT DMG"
+      ],
+      "substats": [
+        "CRIT Rate / DMG",
+        "Energy Recharge",
+        "ATK% / EM"
+      ],
+      "breakpoints": "CRIT Ratio 1:2 | ER: 130%-180% حسب الفريق"
+    }
+  },
   "arataki_itto": {
     "id": "arataki_itto",
     "name": "Arataki Itto",
@@ -2288,6 +2381,99 @@
         "CRIT Rate / DMG",
         "Energy Recharge",
         "HP%"
+      ],
+      "breakpoints": "CRIT Ratio 1:2 | ER: 130%-180% حسب الفريق"
+    }
+  },
+  "danica": {
+    "id": "danica",
+    "name": "Danica",
+    "arName": "Danica",
+    "rarity": 5,
+    "element": "Electro",
+    "weaponType": "Claymore",
+    "substat": "ATK",
+    "tiers": {
+      "gems": [
+        "vajrada_amethyst_sliver",
+        "vajrada_amethyst_fragment",
+        "vajrada_amethyst_chunk",
+        "vajrada_amethyst_gemstone"
+      ],
+      "boss": "damaged_flint",
+      "specialty": "flockingweed",
+      "common": [
+        "ethereal_glimmershard",
+        "ethereal_crystal",
+        "ethereal_crystalscale_stone"
+      ],
+      "books": [
+        "teachings_of_glory",
+        "guide_to_glory",
+        "philosophies_of_glory"
+      ],
+      "weeklyBoss": "twisted_withered_branch"
+    },
+    "talentPriority": [
+      "skill",
+      "burst",
+      "normal"
+    ],
+    "recommendedWeapons": [
+      {
+        "weaponId": "a_teaspoon_of_transcendence",
+        "tag": "أقوى خيار (5★)"
+      },
+      {
+        "weaponId": "a_thousand_blazing_suns",
+        "tag": "5★ مناسب (CRIT Rate)"
+      },
+      {
+        "weaponId": "beacon_of_the_reed_sea",
+        "tag": "5★ مناسب (CRIT Rate)"
+      },
+      {
+        "weaponId": "fang_of_the_mountain_king",
+        "tag": "5★ مناسب (CRIT Rate)"
+      }
+    ],
+    "recommendedArtifacts": [
+      {
+        "sets": [
+          {
+            "setId": "emblem_of_severed_fate",
+            "pieces": 4
+          }
+        ],
+        "note": "طقم أساسي مناسب لعنصر Electro"
+      },
+      {
+        "sets": [
+          {
+            "setId": "thundering_fury",
+            "pieces": 4
+          }
+        ],
+        "note": "بديل قوي حسب دور الشخصية في الفريق"
+      }
+    ],
+    "artifactStats": {
+      "sands": [
+        "ATK%",
+        "Energy Recharge"
+      ],
+      "goblet": [
+        "Electro DMG Bonus",
+        "Elemental Mastery"
+      ],
+      "circlet": [
+        "CRIT Rate",
+        "CRIT DMG"
+      ],
+      "substats": [
+        "CRIT Rate / DMG",
+        "Energy Recharge",
+        "ATK% / EM"
       ],
       "breakpoints": "CRIT Ratio 1:2 | ER: 130%-180% حسب الفريق"
     }
